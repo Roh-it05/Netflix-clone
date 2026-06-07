@@ -1,0 +1,290 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("netflix2 bg.jpg");
+  background-size: auto;
+}
+
+.header {
+  height: 10%;
+  width: auto;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+
+.navBtns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo {
+  color: rgb(229, 9, 20);
+  font-size: 40px;
+  font-weight: bolder;
+}
+
+#lang {
+  height: 35px;
+  width: 85px;
+  background: transparent;
+  color: white;
+  border-radius: 7px;
+  letter-spacing: 1px;
+}
+
+#lang:hover {
+  border: 1px solid white;
+}
+
+.signBtn {
+  height: 35px;
+  width: 80px;
+  border-radius: 7px;
+  background-color: rgb(229, 9, 20);
+  color: white;
+  font-weight: bolder;
+  cursor: pointer;
+}
+.signBtn:hover {
+  background-color: rgba(229, 9, 20, 0.8);
+}
+
+.main {
+  color: white;
+  text-align: center;
+  padding-top: 180px;
+}
+
+.h1 {
+  letter-spacing: 1px;
+  font-size: 50px;
+}
+
+.input {
+  height: 50px;
+  width: 400px;
+  border-radius: 5px;
+  background: transparent;
+  color: rgb(255, 255, 255);
+}
+.input:hover {
+  border: 1px solid white;
+}
+
+.submitBtn {
+  height: 58px;
+  width: 160px;
+  border-radius: 5px;
+  background-color: rgb(229, 9, 20);
+  color: white;
+  font-weight: bolder;
+  font-size: large;
+}
+
+.submitBtn:hover {
+  background-color: rgba(229, 9, 20, 0.8);
+}
+
+.h2 {
+  height: 50px;
+  width: auto;
+  color: white;
+  margin-top: 250px;
+  margin-left: 110px;
+}
+
+.card-container {
+  height: auto;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.card1 {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  margin: 15px;
+  background-image: url("dhurandhar.webp");
+  background-size: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card1:hover {
+  transform: scale(1.05);
+}
+.card2 {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  margin: 15px;
+  background-image: url("kara.webp");
+  background-size: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card2:hover {
+  transform: scale(1.05);
+}
+.card3 {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  margin: 15px;
+  background-image: url("officeRomance.webp");
+  background-size: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card3:hover {
+  transform: scale(1.05);
+}
+.card4 {
+  height: 300px;
+  width: 250px;
+  background-color: white;
+  margin: 15px;
+  background-image: url("berlin.webp");
+  background-size: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card4:hover {
+  transform: scale(1.05);
+}
+
+.content {
+  height: auto;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.box {
+  height: 300px;
+  width: 700px;
+  margin: 15px;
+  background-color: rgb(24, 1, 41);
+  border-radius: 10px;
+}
+h2 {
+  color: white;
+  margin: 30px;
+}
+.p1 {
+  color: gray;
+  margin: 30px;
+}
+
+.description {
+  height: auto;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.helpBox {
+  height: 90px;
+  width: 1100px;
+  margin: 5px;
+  color: white;
+  background-color: rgb(42, 42, 42);
+  display: flex;
+  justify-content: space-between;
+
+  cursor: pointer;
+}
+
+.helpBox:hover {
+  background-color: rgb(70, 69, 69);
+}
+.desP {
+  font-size: 25px;
+  padding-left: 30px;
+}
+
+.plush {
+  font-size: 70px;
+  padding-right: 25px;
+}
+
+.footer {
+  height: auto;
+  width: 100%;
+  background-color: black;
+  padding-top: 70px;
+  display: inline-block;
+  text-align: center;
+  color: white;
+}
+
+.large {
+  width: 750px;
+}
+
+.contact {
+  height: auto;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.boses1 {
+  height: 300px;
+  width: 250px;
+  background-color: black;
+  color: white;
+  padding-top: 150px;
+}
+
+.last {
+  height: auto;
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+  display: inline-block;
+}
+
+.padding {
+  padding-left: 180px;
+  padding-top: 30px;
+  color: rgb(137, 135, 135);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .box {
+    width: 90%;
+  }
+  .input {
+    width: 90%;
+  }
+}
